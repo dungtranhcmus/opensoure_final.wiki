@@ -1,1 +1,1 @@
-## ### # Welcome to the opensoure_final wiki!
+## Welcome to the opensoure_final wiki!
